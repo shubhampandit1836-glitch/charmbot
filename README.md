@@ -25,5 +25,5 @@ This project is fully dockerized for a clean, reproducible environment.
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-cd your-repo-name
+git clone [https://github.com/shubhampandit1836-glitch/charmbot.git](https://github.com/shubhampandit1836-glitch/charmbot.git)
+cd charmbot
