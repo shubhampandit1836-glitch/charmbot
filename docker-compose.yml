@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  charmbot-api:
+    build: .
+    container_name: charmbot_backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # Mounts your local files into the container so database and RAG data persist
+      - ./chatbot.db:/app/chatbot.db
+      - ./faiss_store:/app/faiss_store
+    restart: always

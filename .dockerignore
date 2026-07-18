@@ -1,0 +1,9 @@
+.venv/
+.env
+chatbot.db
+chatbot.db-shm
+chatbot.db-wal
+chatbot.zip
+faiss_store/
+__pycache__/
+*.ipynb
