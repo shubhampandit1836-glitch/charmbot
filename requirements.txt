@@ -11,6 +11,7 @@ langchain-community>=0.0.24
 langchain-groq>=0.0.3
 langchain-openai>=0.0.8
 langgraph>=0.0.26
+langgraph-checkpoint-sqlite
 
 # RAG, Text Processing & Vector Indexing
 pypdf>=4.0.0
